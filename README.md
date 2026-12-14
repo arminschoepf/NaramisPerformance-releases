@@ -22,8 +22,11 @@ Fingerprints der Release-Schlüssel (SHA-256 des öffentlichen Schlüssels):
 
 | Schlüssel | Fingerprint |
 |---|---|
-| Release-Schlüssel | wird mit dem ersten signierten Release veröffentlicht |
-| Ersatzschlüssel (offline) | wird mit dem ersten signierten Release veröffentlicht |
+| Release-Schlüssel `NPAnalyse-Release-2026` | `e36d275a8b1d39e924ba52e16910429270cd7905baaa59a1a53cf8983ddd0754` |
+| Ersatzschlüssel (offline) `NPAnalyse-Backup-2026` | `32cffc12d657911eaf0eda500355136385655dd9ffbc00139fd4dca5a4cf95da` |
+
+Die öffentlichen Schlüssel selbst liegen im Ordner [keys/](keys/). Der Fingerprint ist der SHA-256 des DER-kodierten
+Schlüssels (Inhalt zwischen den PEM-Zeilen, base64-dekodiert).
 
 Manuelle Prüfung der Prüfsumme in PowerShell: `Get-FileHash .\NPAnalyse_<version>.zip -Algorithm SHA256`. Der Wert muss mit
 `release.json` übereinstimmen.
